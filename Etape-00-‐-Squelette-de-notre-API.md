@@ -44,34 +44,34 @@ ChatGPT
 
 Un outil puissant pour parvenir à nos fins est ChatGPT. Mais attention, nous allons devoir nous y reprendre à plusieurs fois pour construire cette structure qui répond à tous les critères à suivre:
 
-MyAPI
-│   .env                                //externalisation des variables d'environnements
-│   .gitignore                          //exclusion des fichiers et répertoires
-│   app.js                              //point d entrée de notre API
-│   package-lock.json
-│   package.json                        //configuration des dépendances (npm)
-│   README.md
-│   server.js                           //fichier initiale pour lancer serveur (écoute)
-│   
-├───.idea
-│       .gitignore
-│       jsLibraryMappings.xml
-│       modules.xml
-│       untitled.iml
-│       vcs.xml
-│       workspace.xml
-│       
-├───controllers                         //couche logique permettant le lien entre les requêtes et la logique métier
-│       users.js                        //chaque ressources disposera de sa propre logique métier
-│       
-├───docs                                //répertoire contenant la documentation technique
-│       IDESetup.md
-│       ProjectSetup.md
-│       
-├───middleware                          //intégration de librairies, comme la gestion d'exceptions
-│       errorHandler.js
-└───routes                             //couche logique permettant le routage des requêtes
-        users.js                       //chaque ressource disposera de son propre routage
+`MyAPI`
+`│   .env                                //externalisation des variables d'environnements`
+`│   .gitignore                          //exclusion des fichiers et répertoires`
+`│   app.js                              //point d entrée de notre API`
+`│   package-lock.json`
+`│   package.json                        //configuration des dépendances (npm)`
+`│   README.md`
+`│   server.js                           //fichier initiale pour lancer serveur (écoute)`
+`│   `
+`├───.idea`
+`│       .gitignore`
+`│       jsLibraryMappings.xml`
+`│       modules.xml`
+`│       untitled.iml`
+`│       vcs.xml`
+`│       workspace.xml`
+`│       `
+`├───controllers                         //couche logique permettant le lien entre les requêtes et la logique métier`
+`│       users.js                        //chaque ressources disposera de sa propre logique métier`
+`│       `
+`├───docs                                //répertoire contenant la documentation technique`
+`│       IDESetup.md`
+`│       ProjectSetup.md`
+`│       `
+`├───middleware                          //intégration de librairies, comme la gestion d'exceptions`
+`│       errorHandler.js`
+`└───routes                             //couche logique permettant le routage des requêtes`
+        `users.js                       //chaque ressource disposera de son propre routage`
 
 Voici le prompt initial utilisé pour arriver à ce résultat:
 
